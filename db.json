@@ -1,4 +1,5 @@
-[
+{
+  "products": [
     {
         "id": 160,
         "title": "External Hard Drive",
@@ -779,4 +780,57 @@
         "creationAt": "2026-01-28T02:55:46.000Z",
         "updatedAt": "2026-01-28T02:55:46.000Z"
     }
-]
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "Giới thiệu môn NNPTUD",
+      "content": "Bài post mẫu giới thiệu môn học và yêu cầu bài tập.",
+      "isDeleted": false,
+      "creationAt": "2026-01-27T10:00:00.000Z",
+      "updatedAt": "2026-01-27T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Hướng dẫn sử dụng JSON Server",
+      "content": "Ví dụ cách sử dụng db.json làm CSDL giả lập cho REST API.",
+      "isDeleted": true,
+      "creationAt": "2026-01-27T11:00:00.000Z",
+      "updatedAt": "2026-01-27T11:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Bài tập CRUD Comments",
+      "content": "Yêu cầu sinh viên cài đặt đầy đủ CRUD cho comments gắn với từng post.",
+      "isDeleted": false,
+      "creationAt": "2026-01-27T12:00:00.000Z",
+      "updatedAt": "2026-01-27T12:00:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": "1",
+      "author": "Giảng viên",
+      "content": "Hãy đọc kỹ yêu cầu bài tập trước khi thực hiện.",
+      "creationAt": "2026-01-27T10:15:00.000Z",
+      "updatedAt": "2026-01-27T10:15:00.000Z"
+    },
+    {
+      "id": "2",
+      "postId": "2",
+      "author": "Sinh viên",
+      "content": "Em đã cài đặt JSON Server thành công.",
+      "creationAt": "2026-01-27T11:10:00.000Z",
+      "updatedAt": "2026-01-27T11:10:00.000Z"
+    },
+    {
+      "id": "3",
+      "postId": "3",
+      "author": "Sinh viên",
+      "content": "Em sẽ cài đặt CRUD cho comments theo yêu cầu.",
+      "creationAt": "2026-01-27T12:10:00.000Z",
+      "updatedAt": "2026-01-27T12:10:00.000Z"
+    }
+  ]
+}

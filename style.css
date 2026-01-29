@@ -24,11 +24,7 @@ h1 {
     text-align: center;
 }
 
-/* Thanh công cụ */
-.row.mb-4 {
-    gap: 15px;
-}
-
+/* Form & controls */
 .form-control, .form-select {
     border-radius: 8px;
     border: 2px solid #e0e0e0;
@@ -141,6 +137,18 @@ h1 {
 .btn-sm {
     padding: 6px 12px;
     font-size: 0.85rem;
+}
+
+/* Post bị xoá mềm */
+.post-deleted {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.badge-status {
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 0.8rem;
 }
 
 /* Phân trang */

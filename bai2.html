@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Posts & Comments</title>
+    <meta name="referrer" content="no-referrer">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container-fluid py-5">
+        <div class="container">
+            <h1 class="mb-4">Quản lý Posts & Comments (Bài 2)</h1>
+            
+            <!-- Form Post -->
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <h4>Post</h4>
+                    <form id="postForm" class="card card-body mb-3">
+                        <div class="mb-3">
+                            <label for="postId" class="form-label">ID (tự tăng, để trống khi tạo mới)</label>
+                            <input type="text" id="postId" class="form-control" placeholder="Để trống để hệ thống tự tăng" />
+                        </div>
+                        <div class="mb-3">
+                            <label for="postTitle" class="form-label">Tiêu đề</label>
+                            <input type="text" id="postTitle" class="form-control" required />
+                        </div>
+                        <div class="mb-3">
+                            <label for="postContent" class="form-label">Nội dung</label>
+                            <textarea id="postContent" class="form-control" rows="3" required></textarea>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button type="submit" class="btn btn-primary" id="savePostBtn">Lưu Post</button>
+                            <button type="button" class="btn btn-secondary" id="resetPostBtn">Reset</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <h4>Tìm kiếm & Lọc</h4>
+                    <div class="card card-body">
+                        <div class="mb-3">
+                            <input type="text" id="searchInput" class="form-control" placeholder="🔍 Tìm kiếm theo tiêu đề post...">
+                        </div>
+                        <div class="mb-3">
+                            <select id="filterDeletedSelect" class="form-select">
+                                <option value="all">Tất cả (bao gồm đã xoá mềm)</option>
+                                <option value="active">Chỉ post đang hoạt động</option>
+                                <option value="deleted">Chỉ post đã xoá mềm</option>
+                            </select>
+                        </div>
+                            <button id="resetFilterBtn" class="btn btn-secondary w-100">Đặt lại</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Danh sách posts -->
+            <div class="table-responsive mb-4">
+                <table class="table table-hover table-striped">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>ID</th>
+                            <th>Tiêu đề</th>
+                            <th>Trạng thái</th>
+                            <th>Ngày tạo</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody id="postTable">
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Khu vực comments -->
+            <div class="row">
+                <div class="col-md-12">
+                    <h4>Comments cho Post: <span id="currentPostTitle" class="text-primary">Chưa chọn post</span></h4>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <form id="commentForm" class="card card-body mb-3">
+                                <div class="mb-3">
+                                    <label for="commentId" class="form-label">ID Comment (tự tăng, để trống khi tạo mới)</label>
+                                    <input type="text" id="commentId" class="form-control" placeholder="Để trống để hệ thống tự tăng" />
+                                </div>
+                                <div class="mb-3">
+                                    <label for="commentAuthor" class="form-label">Tên người comment</label>
+                                    <input type="text" id="commentAuthor" class="form-control" required />
+                                </div>
+                                <div class="mb-3">
+                                    <label for="commentContent" class="form-label">Nội dung</label>
+                                    <textarea id="commentContent" class="form-control" rows="3" required></textarea>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <button type="submit" class="btn btn-primary" id="saveCommentBtn">Lưu Comment</button>
+                                    <button type="button" class="btn btn-secondary" id="resetCommentBtn">Reset</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="col-md-6">
+                            <ul class="list-group" id="commentList">
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
